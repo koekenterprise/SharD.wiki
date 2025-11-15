@@ -10,3 +10,4 @@
 ### INSERT Mode Keys:
  * 'Ctrl + K' -> COPY a selected text area (only usable in insert mode).
 * 'Ctrl + Y' -> PASTE the copied text area (only usable in insert mode).
+* 'Ctrl + A/W/S/D' -> SELECT the text to be either copied or cutted (only usable in insert mode).
